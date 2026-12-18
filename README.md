@@ -68,7 +68,7 @@ Prerequisites on Windows 10/11:
 
 ```powershell
 # Run in development
-cargo run -p arke-app
+cargo run --bin veylpane
 
 # Format, strict Clippy, and full test suite
 cargo fmt --all --check
@@ -93,9 +93,9 @@ VeylPane collects zero analytics, zero telemetry, and makes no background networ
 
 ---
 
-## License & Attribution
+## License
 
 Licensed under the **GNU Affero General Public License v3.0** ([AGPL-3.0](LICENSE)).
-See [NOTICE](NOTICE) for copyright and attribution notices, [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for dependency licenses.
+See [NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for copyright and dependency license notices.
 
-**VeylPane** is developed and maintained by **Praneeth Reddy Illuru** ([@praneethilluru](https://github.com/praneethilluru)), derived from Arke ([NOTICE](NOTICE)).
+Copyright © 2026 **Praneeth Reddy Illuru** ([@praneethilluru](https://github.com/praneethilluru)).

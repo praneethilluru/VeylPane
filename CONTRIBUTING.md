@@ -13,7 +13,7 @@ By participating in this project, you agree to abide by the [Code of Conduct](CO
 You need Windows 10 or 11, the Rust toolchain pinned in `rust-toolchain.toml`, MSVC build tools, and [cargo-nextest](https://nexte.st/). For 32-bit (`x86`) targets, also install `rustup target add i686-pc-windows-msvc`.
 
 ```powershell
-cargo run -p arke-app                                   # Run VeylPane
+cargo run --bin veylpane                                # Run VeylPane
 cargo fmt --all                                         # Format all crates
 cargo clippy --locked --workspace --all-targets -- -D warnings
 cargo check --workspace --all-targets --target i686-pc-windows-msvc
