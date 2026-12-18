@@ -1,0 +1,35 @@
+name: Translation / 翻译问题
+description: Report a wording or translation issue in VeylPane.
+labels: [translation, triage]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: "简体中文, Deutsch, Español, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where in VeylPane?
+      description: Page, menu, dialog, or setting name.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: Current text
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Suggested text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: VeylPane version
+      placeholder: "0.13.2"

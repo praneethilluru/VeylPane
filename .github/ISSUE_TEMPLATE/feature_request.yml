@@ -1,0 +1,30 @@
+name: Feature request / 功能建议
+description: Suggest something VeylPane should do.
+labels: [enhancement, triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the workflow or problem you are trying to solve.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Describe your ideal solution or UX.
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Architecture
+      options:
+        - Windows x64
+        - Windows x86
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues first and this is a single focused request.
+          required: true

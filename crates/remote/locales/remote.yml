@@ -1,0 +1,277 @@
+_version: 2
+remote.no_host:
+  en: "Can't find the server %{host}"
+  zh-TW: "找不到伺服器 %{host}"
+  zh-CN: "找不到服务器 %{host}"
+  de: Der Server %{host} wurde nicht gefunden
+  es: No se encuentra el servidor %{host}
+  pt-BR: Não foi possível encontrar o servidor %{host}
+  ja: サーバー %{host} が見つかりません
+  ru: "Не удается найти сервер %{host}"
+  fr: "Serveur %{host} introuvable"
+  ko: "서버 %{host}을(를) 찾을 수 없습니다"
+  th: "ไม่พบเซิร์ฟเวอร์ %{host}"
+remote.unreachable:
+  en: "Can't connect to %{host}; check the address and port"
+  zh-TW: "無法連線到 %{host}，請檢查位址和連接埠"
+  zh-CN: "无法连接到 %{host}，请检查地址和端口"
+  de: Verbindung zu %{host} nicht möglich; Adresse und Port prüfen
+  es: No se puede conectar con %{host}; compruebe la dirección y el puerto
+  pt-BR: Não foi possível conectar a %{host}; verifique o endereço e a porta
+  ja: "%{host} に接続できません。アドレスとポートを確認してください"
+  ru: "Не удается подключиться к %{host}; проверьте адрес и порт"
+  fr: "Impossible de se connecter à %{host} ; vérifiez l'adresse et le port"
+  ko: "%{host}에 연결할 수 없습니다. 주소와 포트를 확인하세요"
+  th: "เชื่อมต่อ %{host} ไม่ได้ ตรวจสอบที่อยู่และพอร์ต"
+remote.elsewhere:
+  en: "The server sends this on to another server, %{host}"
+  zh-TW: "伺服器把這個轉到另一台伺服器 %{host}"
+  zh-CN: "服务器把这个转到另一台服务器 %{host}"
+  de: "Der Server leitet dies an einen anderen Server weiter: %{host}"
+  es: "El servidor envía esto a otro servidor, %{host}"
+  pt-BR: "O servidor encaminha isto para outro servidor, %{host}"
+  ja: "サーバーがこれを別のサーバー %{host} に転送しています"
+  ru: "Сервер перенаправляет это на другой сервер, %{host}"
+  fr: "Le serveur renvoie ceci vers un autre serveur, %{host}"
+  ko: "서버가 이것을 다른 서버 %{host}(으)로 보냅니다"
+  th: "เซิร์ฟเวอร์ส่งต่อรายการนี้ไปยังเซิร์ฟเวอร์อื่น %{host}"
+remote.timeout:
+  en: "The server isn't responding"
+  zh-TW: "伺服器沒有回應"
+  zh-CN: "服务器没有响应"
+  de: Der Server antwortet nicht
+  es: El servidor no responde
+  pt-BR: O servidor não está respondendo
+  ja: サーバーが応答しません
+  ru: "Сервер не отвечает"
+  fr: "Le serveur ne répond pas"
+  ko: "서버가 응답하지 않습니다"
+  th: "เซิร์ฟเวอร์ไม่ตอบสนอง"
+remote.lost:
+  en: The connection to the server was lost
+  zh-TW: 與伺服器的連線中斷了
+  zh-CN: 与服务器的连接断开了
+  de: Die Verbindung zum Server wurde unterbrochen
+  es: Se perdió la conexión con el servidor
+  pt-BR: A conexão com o servidor foi perdida
+  ja: サーバーとの接続が切断されました
+  ru: "Подключение к серверу потеряно"
+  fr: "La connexion au serveur a été perdue"
+  ko: "서버와의 연결이 끊어졌습니다"
+  th: "การเชื่อมต่อกับเซิร์ฟเวอร์ขาดหาย"
+remote.needs_login:
+  en: You need to sign in to this server
+  zh-TW: 需要登入這台伺服器
+  zh-CN: 需要登录此服务器
+  de: Sie müssen sich an diesem Server anmelden
+  es: Debe iniciar sesión en este servidor
+  pt-BR: É preciso entrar neste servidor
+  ja: このサーバーにサインインする必要があります
+  ru: "Нужно войти на этот сервер"
+  fr: "Vous devez vous connecter à ce serveur"
+  ko: "이 서버에 로그인해야 합니다"
+  th: "คุณต้องลงชื่อเข้าใช้เซิร์ฟเวอร์นี้"
+remote.no_agent_key:
+  en: No SSH agent key is available. Start your SSH agent and add a key, enter a password, or choose a key file
+  zh-TW: 沒有可用的 SSH 代理程式金鑰。請啟動 SSH 代理程式並加入金鑰、輸入密碼，或選擇金鑰檔
+  zh-CN: 没有可用的 SSH 代理密钥。请启动 SSH 代理并添加密钥、输入密码，或选择密钥文件
+  de: "Kein SSH-Agent-Schlüssel verfügbar. Starten Sie Ihren SSH-Agent und fügen Sie einen Schlüssel hinzu, geben Sie ein Kennwort ein oder wählen Sie eine Schlüsseldatei"
+  es: "No hay ninguna clave del agente SSH disponible. Inicie su agente SSH y añada una clave, escriba una contraseña o elija un archivo de clave"
+  pt-BR: "Nenhuma chave do agente SSH está disponível. Inicie seu agente SSH e adicione uma chave, digite uma senha ou escolha um arquivo de chave"
+  ja: SSH エージェントの鍵がありません。SSH エージェントを起動して鍵を追加するか、パスワードを入力するか、鍵ファイルを選んでください
+  ru: "Нет доступного ключа агента SSH. Запустите агент SSH и добавьте ключ, введите пароль или выберите файл ключа"
+  fr: "Aucune clé de l'agent SSH n'est disponible. Démarrez votre agent SSH et ajoutez une clé, saisissez un mot de passe ou choisissez un fichier de clé"
+  ko: "사용할 수 있는 SSH 에이전트 키가 없습니다. SSH 에이전트를 시작해 키를 추가하거나, 암호를 입력하거나, 키 파일을 선택하세요"
+  th: "ไม่มีคีย์ของ SSH agent ที่ใช้ได้ เริ่ม SSH agent แล้วเพิ่มคีย์ ป้อนรหัสผ่าน หรือเลือกไฟล์คีย์"
+remote.agent_refused:
+  en: The server accepted none of your SSH agent's keys. Enter a password or choose a key file
+  zh-TW: 伺服器不接受 SSH 代理程式中的任何金鑰。請輸入密碼或選擇金鑰檔
+  zh-CN: 服务器不接受 SSH 代理中的任何密钥。请输入密码或选择密钥文件
+  de: "Der Server hat keinen der Schlüssel Ihres SSH-Agents akzeptiert. Geben Sie ein Kennwort ein oder wählen Sie eine Schlüsseldatei"
+  es: "El servidor no aceptó ninguna clave de su agente SSH. Escriba una contraseña o elija un archivo de clave"
+  pt-BR: "O servidor não aceitou nenhuma chave do seu agente SSH. Digite uma senha ou escolha um arquivo de chave"
+  ja: サーバーは SSH エージェントのどの鍵も受け付けませんでした。パスワードを入力するか、鍵ファイルを選んでください
+  ru: "Сервер не принял ни один из ключей вашего агента SSH. Введите пароль или выберите файл ключа"
+  fr: "Le serveur n'a accepté aucune clé de votre agent SSH. Saisissez un mot de passe ou choisissez un fichier de clé"
+  ko: "서버가 SSH 에이전트의 어떤 키도 받아들이지 않았습니다. 암호를 입력하거나 키 파일을 선택하세요"
+  th: "เซิร์ฟเวอร์ไม่รับคีย์ใดของ SSH agent เลย ป้อนรหัสผ่านหรือเลือกไฟล์คีย์"
+remote.login_failed:
+  en: The user name or password is incorrect
+  zh-TW: 使用者名稱或密碼不正確
+  zh-CN: 用户名或密码不正确
+  de: Benutzername oder Kennwort ist falsch
+  es: El nombre de usuario o la contraseña son incorrectos
+  pt-BR: O nome de usuário ou a senha está incorreto
+  ja: ユーザー名またはパスワードが正しくありません
+  ru: "Неверное имя пользователя или пароль"
+  fr: "Le nom d'utilisateur ou le mot de passe est incorrect"
+  ko: "사용자 이름 또는 암호가 올바르지 않습니다"
+  th: "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
+remote.host_unknown:
+  en: "First connection to this server. Check that its key fingerprint is %{fingerprint}"
+  zh-TW: "第一次連線到這台伺服器，請確認它的金鑰指紋是 %{fingerprint}"
+  zh-CN: "第一次连接到此服务器，请确认它的密钥指纹是 %{fingerprint}"
+  de: Erste Verbindung mit diesem Server. Prüfen Sie, ob sein Schlüssel-Fingerabdruck %{fingerprint} lautet
+  es: Primera conexión a este servidor. Compruebe que la huella digital de su clave sea %{fingerprint}
+  pt-BR: Primeira conexão com este servidor. Confirme que a impressão digital da chave é %{fingerprint}
+  ja: このサーバーへの初回接続です。キーのフィンガープリントが %{fingerprint} であることを確認してください
+  ru: "Первое подключение к этому серверу. Убедитесь, что отпечаток его ключа — %{fingerprint}"
+  fr: "Première connexion à ce serveur. Vérifiez que l'empreinte de sa clé est %{fingerprint}"
+  ko: "이 서버에 처음 연결합니다. 키 지문이 %{fingerprint}인지 확인하세요"
+  th: "การเชื่อมต่อเซิร์ฟเวอร์นี้ครั้งแรก ตรวจสอบว่าลายนิ้วมือคีย์คือ %{fingerprint}"
+remote.host_changed:
+  en: "The key of %{host} has changed. Someone may be intercepting the connection; VeylPane did not connect"
+  zh-TW: "%{host} 的金鑰變了，可能有人在攔截連線，VeylPane 沒有連線"
+  zh-CN: "%{host} 的密钥变了，可能有人在拦截连接，VeylPane 没有连接"
+  de: Der Schlüssel von %{host} hat sich geändert. Möglicherweise fängt jemand die Verbindung ab; VeylPane hat keine Verbindung hergestellt
+  es: La clave de %{host} ha cambiado. Alguien puede estar interceptando la conexión; VeylPane no se conectó
+  pt-BR: A chave de %{host} mudou. Alguém pode estar interceptando a conexão; o VeylPane não se conectou
+  ja: "%{host} のキーが変更されました。接続が傍受されている可能性があるため、VeylPane は接続しませんでした"
+  ru: "Ключ %{host} изменился. Возможно, кто-то перехватывает подключение; VeylPane не подключился"
+  fr: "La clé de %{host} a changé. Quelqu'un intercepte peut-être la connexion ; VeylPane ne s'est pas connecté"
+  ko: "%{host}의 키가 변경되었습니다. 누군가 연결을 가로채고 있을 수 있으므로 VeylPane는 연결하지 않았습니다"
+  th: "คีย์ของ %{host} เปลี่ยนไป อาจมีผู้แอบดักการเชื่อมต่อ VeylPane จึงไม่ได้เชื่อมต่อ"
+remote.insecure:
+  en: "The password would go unencrypted over http; sign in to allow it"
+  zh-TW: "密碼會以 http 明文傳送，登入時可選擇允許"
+  zh-CN: "密码会以 http 明文发送，登录时可选择允许"
+  de: Das Kennwort würde unverschlüsselt über http gesendet; melden Sie sich an, um dies zu erlauben
+  es: La contraseña viajaría sin cifrar por http; inicie sesión para permitirlo
+  pt-BR: A senha iria sem criptografia por http; entre para permitir
+  ja: パスワードが http で暗号化されずに送信されます。許可するにはサインインしてください
+  ru: "Пароль будет передан в незашифрованном виде по http; войдите, чтобы разрешить это"
+  fr: "Le mot de passe passerait non chiffré via http ; connectez-vous pour l'autoriser"
+  ko: "암호가 http를 통해 암호화되지 않은 상태로 전송됩니다. 허용하려면 로그인하세요"
+  th: "รหัสผ่านจะถูกส่งผ่าน http โดยไม่เข้ารหัส ลงชื่อเข้าใช้เพื่ออนุญาต"
+remote.bad_key:
+  en: "Can't use the key file: %{reason}"
+  zh-TW: "無法使用金鑰檔：%{reason}"
+  zh-CN: "无法使用密钥文件：%{reason}"
+  de: "Die Schlüsseldatei kann nicht verwendet werden: %{reason}"
+  es: "No se puede usar el archivo de clave: %{reason}"
+  pt-BR: "Não foi possível usar o arquivo de chave: %{reason}"
+  ja: "キー ファイルを使用できません: %{reason}"
+  ru: "Не удается использовать файл ключа: %{reason}"
+  fr: "Impossible d'utiliser le fichier de clé : %{reason}"
+  ko: "키 파일을 사용할 수 없습니다: %{reason}"
+  th: "ใช้ไฟล์คีย์ไม่ได้: %{reason}"
+remote.not_found:
+  en: The item was not found on the server
+  zh-TW: 伺服器上找不到這個項目
+  zh-CN: 服务器上找不到此项目
+  de: Das Element wurde auf dem Server nicht gefunden
+  es: No se encontró el elemento en el servidor
+  pt-BR: O item não foi encontrado no servidor
+  ja: サーバー上に項目が見つかりません
+  ru: "Элемент не найден на сервере"
+  fr: "Élément introuvable sur le serveur"
+  ko: "서버에서 항목을 찾을 수 없습니다"
+  th: "ไม่พบรายการบนเซิร์ฟเวอร์"
+remote.denied:
+  en: The server denied access
+  zh-TW: 伺服器拒絕存取
+  zh-CN: 服务器拒绝访问
+  de: Der Server hat den Zugriff verweigert
+  es: El servidor denegó el acceso
+  pt-BR: O servidor negou o acesso
+  ja: サーバーがアクセスを拒否しました
+  ru: "Сервер отказал в доступе"
+  fr: "Le serveur a refusé l'accès"
+  ko: "서버가 액세스를 거부했습니다"
+  th: "เซิร์ฟเวอร์ปฏิเสธการเข้าถึง"
+remote.exists:
+  en: An item with that name already exists
+  zh-TW: 已有同名的項目
+  zh-CN: 已有同名的项目
+  de: Ein Element mit diesem Namen existiert bereits
+  es: Ya existe un elemento con ese nombre
+  pt-BR: Já existe um item com esse nome
+  ja: その名前の項目が既に存在します
+  ru: "Элемент с таким именем уже существует"
+  fr: "Un élément portant ce nom existe déjà"
+  ko: "이름이 같은 항목이 이미 있습니다"
+  th: "มีรายการชื่อนี้อยู่แล้ว"
+remote.too_large:
+  en: Too large to preview from the server
+  zh-TW: 檔案太大，無法從伺服器預覽
+  zh-CN: 文件太大，无法从服务器预览
+  de: Zu groß für eine Vorschau vom Server
+  es: Demasiado grande para la vista previa desde el servidor
+  pt-BR: Grande demais para visualizar a partir do servidor
+  ja: 大きすぎてサーバーからプレビューできません
+  ru: "Слишком большой для предварительного просмотра с сервера"
+  fr: "Trop volumineux pour un aperçu depuis le serveur"
+  ko: "너무 커서 서버에서 미리 볼 수 없습니다"
+  th: "ใหญ่เกินกว่าจะแสดงตัวอย่างจากเซิร์ฟเวอร์"
+remote.cancelled:
+  en: Cancelled
+  zh-TW: 已取消
+  zh-CN: 已取消
+  de: Abgebrochen
+  es: Cancelado
+  pt-BR: Cancelado
+  ja: キャンセルしました
+  ru: "Отменено"
+  fr: "Annulé"
+  ko: "취소됨"
+  th: "ยกเลิกแล้ว"
+remote.server:
+  en: "The server reported an error: %{reason}"
+  zh-TW: "伺服器回報錯誤：%{reason}"
+  zh-CN: "服务器报告错误：%{reason}"
+  de: "Der Server hat einen Fehler gemeldet: %{reason}"
+  es: "El servidor informó de un error: %{reason}"
+  pt-BR: "O servidor relatou um erro: %{reason}"
+  ja: "サーバーがエラーを報告しました: %{reason}"
+  ru: "Сервер сообщил об ошибке: %{reason}"
+  fr: "Le serveur a signalé une erreur : %{reason}"
+  ko: "서버에서 오류가 보고되었습니다: %{reason}"
+  th: "เซิร์ฟเวอร์รายงานข้อผิดพลาด: %{reason}"
+remote.cert:
+  en: "The server's certificate isn't trusted"
+  zh-TW: 伺服器的憑證不受信任
+  zh-CN: 服务器的证书不受信任
+  de: Dem Zertifikat des Servers wird nicht vertraut
+  es: El certificado del servidor no es de confianza
+  pt-BR: O certificado do servidor não é confiável
+  ja: サーバーの証明書は信頼されていません
+  ru: "Сертификат сервера не является доверенным"
+  fr: "Le certificat du serveur n'est pas approuvé"
+  ko: "서버의 인증서를 신뢰할 수 없습니다"
+  th: "ใบรับรองของเซิร์ฟเวอร์ไม่น่าเชื่อถือ"
+remote.read_only:
+  en: VeylPane can only read from phones for now
+  zh-TW: VeylPane 目前只能讀取手機上的檔案
+  zh-CN: VeylPane 目前只能读取手机上的文件
+  de: VeylPane kann von Telefonen vorerst nur lesen
+  es: Por ahora VeylPane solo puede leer de los teléfonos
+  pt-BR: Por enquanto o VeylPane só consegue ler de celulares
+  ja: 現在、VeylPane はスマートフォンからの読み取りにのみ対応しています
+  ru: "Пока VeylPane может только читать данные с телефонов"
+  fr: "VeylPane ne peut que lire depuis les téléphones pour l'instant"
+  ko: "현재 VeylPane는 휴대폰에서 읽기만 지원합니다"
+  th: "ตอนนี้ VeylPane อ่านจากโทรศัพท์ได้อย่างเดียว"
+remote.locked:
+  en: The phone denied access. Unlock it and choose File transfer on it
+  zh-TW: 手機拒絕存取。請解鎖手機，並在手機上選擇「檔案傳輸」
+  zh-CN: 手机拒绝访问。请解锁手机，并在手机上选择“文件传输”
+  de: Das Telefon hat den Zugriff verweigert. Entsperren Sie es und wählen Sie darauf Dateiübertragung
+  es: El teléfono denegó el acceso. Desbloquéalo y elige Transferencia de archivos en él
+  pt-BR: O celular negou o acesso. Desbloqueie-o e escolha Transferência de arquivos nele
+  ja: スマートフォンがアクセスを拒否しました。ロックを解除し、スマートフォンで「ファイル転送」を選んでください
+  ru: "Телефон отказал в доступе. Разблокируйте его и выберите на нем «Передача файлов»"
+  fr: "Le téléphone a refusé l'accès. Déverrouillez-le et choisissez Transfert de fichiers dessus"
+  ko: "휴대폰이 액세스를 거부했습니다. 잠금을 해제하고 휴대폰에서 '파일 전송'을 선택하세요"
+  th: "โทรศัพท์ปฏิเสธการเข้าถึง ปลดล็อกแล้วเลือก \"การถ่ายโอนไฟล์\" บนโทรศัพท์"
+remote.device_gone:
+  en: The device was disconnected
+  zh-TW: 裝置已中斷連線
+  zh-CN: 设备已断开连接
+  de: Das Gerät wurde getrennt
+  es: El dispositivo se desconectó
+  pt-BR: O dispositivo foi desconectado
+  ja: デバイスの接続が切れました
+  ru: "Устройство было отключено"
+  fr: "L'appareil a été déconnecté"
+  ko: "장치 연결이 끊어졌습니다"
+  th: "อุปกรณ์ถูกตัดการเชื่อมต่อ"

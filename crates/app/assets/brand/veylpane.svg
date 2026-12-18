@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- Back folder body with ergonomic left tab -->
+    <path id="backFolder"
+      d="M36 46 H90 Q101 46 108 55 L119 69 Q124 75 133 75 H220 Q236 75 236 91 V192 Q236 208 220 208 H36 Q20 208 20 192 V62 Q20 46 36 46 Z"/>
+
+    <!-- Sleek Windows-11-style front glass flap with gentle shoulder contour -->
+    <path id="frontFlap"
+      d="M20 100 Q20 86 34 86 H96 Q106 86 113 79 L118 74 Q124 68 134 68 H222 Q236 68 236 82 V192 Q236 208 220 208 H36 Q20 208 20 192 Z"/>
+
+    <!-- Subtle inner frosted sheet inside the pocket -->
+    <rect id="innerSheetBack" x="40" y="61" width="174" height="118" rx="12" ry="12"/>
+    <rect id="innerSheetFront" x="32" y="72" width="192" height="118" rx="12" ry="12"/>
+
+    <clipPath id="backClip"><use href="#backFolder"/></clipPath>
+    <clipPath id="flapClip"><use href="#frontFlap"/></clipPath>
+
+    <!-- Deep cobalt/sapphire back plate -->
+    <linearGradient id="backGrad" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+
+    <!-- Top bevel highlight on back folder -->
+    <linearGradient id="backRim" gradientUnits="userSpaceOnUse" x1="20" y1="46" x2="20" y2="92">
+      <stop offset="0" stop-color="#BFDBFE" stop-opacity="0.72"/>
+      <stop offset="0.45" stop-color="#93C5FD" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Peeking crisp file sheets -->
+    <linearGradient id="sheetBackGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BAE6FD" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="sheetFrontGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0F9FF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#BAE6FD" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <!-- Luminous translucent front glass flap (sky -> royal -> indigo) -->
+    <linearGradient id="flapGrad" x1="0.05" y1="0" x2="0.95" y2="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.93"/>
+      <stop offset="0.52" stop-color="#3B82F6" stop-opacity="0.90"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Diagonal glass sheen across the front flap -->
+    <linearGradient id="glassSheen" x1="0.1" y1="0" x2="0.75" y2="0.85">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="0.38" stop-color="#E0F2FE" stop-opacity="0.12"/>
+      <stop offset="0.72" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle dual-pane split glow inside the front pocket -->
+    <linearGradient id="paneSplit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="0.5" stop-color="#E0F2FE" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#C7D2FE" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- Bright top-left frosted rim around front flap -->
+    <linearGradient id="flapRim" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#F0F9FF" stop-opacity="0.92"/>
+      <stop offset="0.45" stop-color="#BAE6FD" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Dark bottom weighting on front flap for 3D depth -->
+    <linearGradient id="flapBottom" gradientUnits="userSpaceOnUse" x1="0" y1="168" x2="0" y2="208">
+      <stop offset="0" stop-color="#1E1B4B" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1E1B4B" stop-opacity="0.24"/>
+    </linearGradient>
+
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5.5" flood-color="#0F172A" flood-opacity="0.28"/>
+    </filter>
+    <filter id="innerCast" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#drop)">
+    <!-- 1. Back folder -->
+    <use href="#backFolder" fill="url(#backGrad)"/>
+    <g clip-path="url(#backClip)">
+      <use href="#backFolder" fill="none" stroke="url(#backRim)" stroke-width="3.5"/>
+      <!-- 2. Peeking layered file panes inside the folder -->
+      <use href="#innerSheetBack" fill="url(#sheetBackGrad)" transform="rotate(-1.5 128 120)"/>
+      <use href="#innerSheetFront" fill="url(#sheetFrontGrad)"/>
+      <!-- 3. Cast shadow from the translucent front glass flap onto the sheets & back -->
+      <use href="#frontFlap" fill="#0F172A" fill-opacity="0.32" transform="translate(0 -4)" filter="url(#innerCast)"/>
+    </g>
+
+    <!-- 4. Frosted glass front flap -->
+    <use href="#frontFlap" fill="url(#flapGrad)"/>
+    <g clip-path="url(#flapClip)">
+      <!-- Diagonal glass veil sheen -->
+      <rect x="20" y="68" width="216" height="140" fill="url(#glassSheen)"/>
+      <!-- Subtle split-pane frosted left column tint + vertical crease -->
+      <path d="M20 86 H96 Q102 86 102 92 V208 H20 Z" fill="#FFFFFF" fill-opacity="0.06"/>
+      <rect x="102" y="96" width="2.5" height="92" rx="1.25" fill="url(#paneSplit)"/>
+      <!-- Bottom 3D depth -->
+      <rect x="20" y="166" width="216" height="42" fill="url(#flapBottom)"/>
+    </g>
+    <!-- Crisp glass edge highlight -->
+    <use href="#frontFlap" fill="none" stroke="url(#flapRim)" stroke-width="2.5"/>
+  </g>
+</svg>

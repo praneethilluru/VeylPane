@@ -1,0 +1,3 @@
+# Release settings read by `cargo xtask`.
+# repo: GitHub repo (owner/name) that hosts releases; set to your repo to enable update checks.
+repo = "OWNER/VeylPane"

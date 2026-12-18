@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & Discussions
+    url: https://github.com/praneethilluru/VeylPane/discussions
+    about: Ask questions or discuss VeylPane workflows and themes.
+  - name: Security vulnerability
+    url: https://github.com/praneethilluru/VeylPane/security/advisories/new
+    about: Please report security issues privately, not in a public issue.

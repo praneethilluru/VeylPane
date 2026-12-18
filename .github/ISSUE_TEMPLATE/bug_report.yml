@@ -1,0 +1,52 @@
+name: Bug report / 问题回报
+description: Something in VeylPane doesn't work as it should. / VeylPane 有地方不正常。
+labels: [bug, triage]
+# VeylPane's "Report a problem" fills in `version`, `windows`, `arch` and `log` by these ids.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Best sent from VeylPane: Settings › About › Report a problem. It fills in most of this.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what happened, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Paste the diagnostic report here. If VeylPane won't start, say so here.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: VeylPane version
+      placeholder: "0.13.2"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: System version
+      placeholder: "Windows 11 24H2 (26100.2033)"
+    validations:
+      required: true
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Build architecture
+      options:
+        - x64
+        - x86
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues first, and this report covers one problem.
+          required: true
